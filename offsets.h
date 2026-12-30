@@ -1,4 +1,4 @@
-namespace offsets {
+namespace Offsets {
     inline constexpr const char* roblox_version = "version-dad5a61e875c45b3";
 
     namespace AirProperties {
