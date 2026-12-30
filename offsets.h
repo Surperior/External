@@ -324,6 +324,7 @@ namespace offsets {
         inline constexpr uintptr_t ChildrenEnd = 0x8;
         inline constexpr uintptr_t ChildrenStart = 0x70;
         inline constexpr uintptr_t ClassDescriptor = 0x18;
+        inline constexpr uintptr_t ClassDescriptorToClassName = 0x8;
         inline constexpr uintptr_t ClassName = 0x8;
         inline constexpr uintptr_t ComponentMap = 0x38;
         inline constexpr uintptr_t Name = 0x0;
