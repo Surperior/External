@@ -495,6 +495,7 @@ namespace Offsets {
     }
 
     namespace Player {
+        inline constexpr uintptr_t LocalPlayer = 0x118;
         inline constexpr uintptr_t AccountAge = 0x394;
         inline constexpr uintptr_t CameraMode = 0x3A8;
         inline constexpr uintptr_t DisplayName = 0x120;
